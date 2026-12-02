@@ -2,10 +2,10 @@
   'use strict';
   if (window.__vershinaMetrikaInstalled) return;
   window.__vershinaMetrikaInstalled = true;
-  var counterId = 114341477;
+  var counterId = 114836856;
   window.ym = window.ym || function () { (window.ym.a = window.ym.a || []).push(arguments); };
   window.ym.l = Date.now();
-  window.ym(counterId, 'init', { webvisor: true, clickmap: true, accurateTrackBounce: true, trackLinks: true });
+  window.ym(counterId, 'init', { clickmap: true, accurateTrackBounce: true, trackLinks: true });
 
   function goal(name) { window.ym(counterId, 'reachGoal', name); }
   document.addEventListener('click', function (event) {
