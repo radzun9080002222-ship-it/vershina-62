@@ -3,7 +3,7 @@ import { NAV, PHONE, PHONE_HREF } from "../data";
 
 export default function Footer() {
   return (
-    <footer className="bg-white">
+    <footer className="bg-white pb-24 md:pb-0">
       <div className="container-x flex flex-col gap-8 py-12 md:flex-row md:items-start md:justify-between">
         <div>
           <Logo height={56} />
